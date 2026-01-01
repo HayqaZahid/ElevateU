@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="How are you feeling today?"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"
+            android:shadowColor="#000000"
+            android:shadowRadius="4"
+            android:shadowDx="1"
+            android:shadowDy="1"/>
+
+        <!-- Mood Grid -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginBottom="32dp">
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/moodHappy"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_weight="1"
+                    android:layout_margin="8dp"
+                    android:text="😊\nHAPPY"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#0A1525"
+                    android:background="#4DF5E7"
+                    android:padding="12dp"
+                    android:gravity="center"
+                    android:letterSpacing="0.05"/>
+
+                <Button
+                    android:id="@+id/moodCalm"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_weight="1"
+                    android:layout_margin="8dp"
+                    android:text="😌\nCALM"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#0A1525"
+                    android:background="#4DF5E7"
+                    android:padding="12dp"
+                    android:gravity="center"
+                    android:letterSpacing="0.05"/>
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/moodSad"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_weight="1"
+                    android:layout_margin="8dp"
+                    android:text="😢\nSAD"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#0A1525"
+                    android:background="#4DF5E7"
+                    android:padding="12dp"
+                    android:gravity="center"
+                    android:letterSpacing="0.05"/>
+
+                <Button
+                    android:id="@+id/moodAnxious"
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_weight="1"
+                    android:layout_margin="8dp"
+                    android:text="😰\nANXIOUS"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#0A1525"
+                    android:background="#4DF5E7"
+                    android:padding="12dp"
+                    android:gravity="center"
+                    android:letterSpacing="0.05"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Instructions -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select a mood to get personalized wellness tips"
+            android:textSize="14sp"
+            android:textColor="#B8F2E6"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="#1A2536"
+            android:paddingHorizontal="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

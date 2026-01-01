@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Luxurious Emerald & Gold Theme -->
+    <color name="primaryDark">#0D4D4D</color>
+    <color name="primary">#1A7A7A</color>
+    <color name="primaryLight">#2D9B9B</color>
+    <color name="accent">#D4AF37</color> <!-- Gold accent -->
+    <color name="accentLight">#F4E5B8</color>
+
+    <!-- Backgrounds -->
+    <color name="lightGreen">#E8F5F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="cardBg">#F5FFFE</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#0D3D3D</color>
+    <color name="textSecondary">#2F5F5F</color>
+    <color name="textLight">#6B9B9B</color>
+
+    <!-- Status -->
+    <color name="success">#2EA043</color>
+    <color name="error">#D73A49</color>
+
+    <!-- Gradient colors for splash -->
+    <color name="gradientStart">#0D4D4D</color>
+    <color name="gradientMiddle">#1A7A7A</color>
+    <color name="gradientEnd">#2D9B9B</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="@drawable/tip_item_background"
+    android:layout_marginBottom="12dp">
+
+    <!-- Checkmark Icon -->
+    <TextView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:text="✓"
+        android:textSize="20sp"
+        android:textColor="#4DF5E7"
+        android:gravity="center"
+        android:background="@drawable/check_circle"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Tip Text -->
+    <TextView
+        android:id="@android:id/text1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Sample Tip"
+        android:textSize="16sp"
+        android:textColor="#E0F7FA"
+        android:lineSpacingExtra="4dp"
+        android:paddingVertical="4dp"/>
+
+</LinearLayout>

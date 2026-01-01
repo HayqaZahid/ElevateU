@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pure_therapy">EleavateU</string>
+    <string name="hello_friend">Hello, Friend</string>
+    <string name="quote_goes_here">Quote goes here</string>
+    <string name="start_calm_breathing">Start Calm Breathing</string>
+    <string name="how_are_you_feeling">How are you feeling?</string>
+    <string name="happy">Happy</string>
+    <string name="calm">Calm</string>
+    <string name="sad">Sad</string>
+    <string name="anxious">Anxious</string>
+    <string name="tap_a_mood_to_save_it">(Tap a mood to save it)</string>
+</resources>

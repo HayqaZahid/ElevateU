@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header with Logout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="25dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/homeGreeting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hiii there"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome to your sanctuary"
+                    android:textSize="14sp"
+                    android:textColor="#80FFFFFF"
+                    android:layout_marginTop="5dp"/>
+            </LinearLayout>
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/btnLogoutHome"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Logout"
+                android:textSize="13sp"
+                android:textColor="#FFFFFF"
+                android:background="#204DF5E7"
+                android:paddingHorizontal="20dp"/>
+        </LinearLayout>
+
+        <!-- Daily Quote Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1A2536"
+            android:padding="20dp"
+            android:layout_marginBottom="30dp"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DAILY WISDOM"
+                android:textSize="12sp"
+                android:textColor="#4DF5E7"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/homeQuote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Take a deep breath. You've got this."
+                android:textSize="16sp"
+                android:textColor="#E6F2FF"
+                android:lineSpacingExtra="4dp"
+                android:textStyle="italic"/>
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="1dp"
+                android:background="#4DF5E7"
+                android:layout_marginTop="15dp"/>
+        </LinearLayout>
+
+        <!-- LUXURY BREATHING SECTION -->
+        <LinearLayout
+            android:id="@+id/breathingSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1A2A3A"
+            android:padding="0dp"
+            android:elevation="12dp"
+            android:layout_marginBottom="30dp">
+
+            <!-- Section Header with YouTube Link -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#152030"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" BREATHING SESSION"
+                        android:textSize="13sp"
+                        android:textColor="#4DF5E7"
+                        android:textStyle="bold"/>
+
+                    <!-- CLICKABLE YouTube Link Text -->
+                    <TextView
+                        android:id="@+id/zenFlowText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Zen Flow Masterclass"
+                        android:textSize="22sp"
+                        android:textColor="#4DF5E7"
+                        android:textStyle="bold"
+                        android:layout_marginTop="5dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:padding="4dp"/>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5:00"
+                    android:textSize="14sp"
+                    android:textColor="#80FFFFFF"/>
+            </LinearLayout>
+
+            <!-- Breathing Animation Area -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="280dp"
+                android:background="#0F1A2A"
+                android:padding="20dp">
+
+                <com.example.elevateu.BreathingView
+                    android:id="@+id/breathingView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Breathe with Intention"
+                    android:textSize="16sp"
+                    android:textColor="#4DF5E7"
+                    android:textStyle="bold"
+                    android:layout_gravity="center_horizontal|top"
+                    android:layout_marginTop="20dp"/>
+            </FrameLayout>
+
+            <!-- Session Info with Timer Display -->
+            <LinearLayout
+                android:id="@+id/statsSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#101A25"
+                android:paddingVertical="15dp">
+
+                <!-- Timer Display -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tvTimerDisplay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="23s"
+                        android:textSize="24sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Remaining"
+                        android:textSize="12sp"
+                        android:textColor="#80FFFFFF"/>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="30dp"
+                    android:background="#2A3A4A"/>
+
+                <!-- Technique -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4-7-8"
+                        android:textSize="24sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Technique"
+                        android:textSize="12sp"
+                        android:textColor="#80FFFFFF"/>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="30dp"
+                    android:background="#2A3A4A"/>
+
+                <!-- Effectiveness -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="98%"
+                        android:textSize="24sp"
+                        android:textColor="#4DF5E7"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Effectiveness"
+                        android:textSize="12sp"
+                        android:textColor="#80FFFFFF"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Start/Stop Button -->
+            <Button
+                android:id="@+id/btnStartBreath"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="BEGIN SESSION"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#0A1525"
+                android:background="#4DF5E7"
+                android:layout_margin="20dp"/>
+        </LinearLayout>
+
+        <!-- Bottom Space -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="40dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_gradient_navy">
+
+    <!-- Animated floating particles -->
+    <View
+        android:id="@+id/particle1"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="100dp"
+        android:background="@drawable/particle_dot"
+        android:alpha="0.6"/>
+
+    <View
+        android:id="@+id/particle2"
+        android:layout_width="4dp"
+        android:layout_height="4dp"
+        android:layout_marginStart="300dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/particle_dot"
+        android:alpha="0.4"/>
+
+    <View
+        android:id="@+id/particle3"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="500dp"
+        android:background="@drawable/particle_dot"
+        android:alpha="0.5"/>
+
+    <View
+        android:id="@+id/particle4"
+        android:layout_width="5dp"
+        android:layout_height="5dp"
+        android:layout_marginStart="280dp"
+        android:layout_marginTop="400dp"
+        android:background="@drawable/particle_dot"
+        android:alpha="0.7"/>
+
+    <!-- Glowing circle behind logo -->
+    <View
+        android:id="@+id/glowCircle"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/logo_glow_circle"
+        android:alpha="0"/>
+
+    <!-- Main content -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true">
+
+        <!-- Logo with elegant frame -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp">
+
+            <ImageView
+                android:id="@+id/appLogo"
+                android:layout_width="360dp"
+                android:layout_height="160dp"
+                android:src="@drawable/applogo"
+                android:contentDescription="ElevateU Logo"
+                android:scaleType="centerInside"
+                android:elevation="8dp"/>
+
+        </RelativeLayout>
+
+        <!-- App Name with elegant styling -->
+        <TextView
+            android:id="@+id/appName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ElevateU"
+            android:textSize="51sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.08"
+            android:shadowColor="#4DA8DA"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="20"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Decorative line -->
+        <View
+            android:id="@+id/decorativeLine"
+            android:layout_width="120dp"
+            android:layout_height="2dp"
+            android:background="#6FBBDB"
+            android:layout_marginBottom="16dp"
+            android:alpha="0"/>
+
+        <!-- Tagline with elegant font -->
+        <TextView
+            android:id="@+id/appTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Mental Wellness Journey"
+            android:textSize="15sp"
+            android:textColor="#A8C5DB"
+            android:letterSpacing="0.12"
+            android:fontFamily="serif"
+            android:textStyle="italic"/>
+
+    </LinearLayout>
+
+    <!-- Bottom section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="60dp">
+
+        <!-- Loading indicator -->
+        <ProgressBar
+            android:id="@+id/loadingIndicator"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:indeterminateTint="#6FBBDB"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Loading text -->
+        <TextView
+            android:id="@+id/loadingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loading your wellness space..."
+            android:textSize="12sp"
+            android:textColor="#6FBBDB"
+            android:letterSpacing="0.08"
+            android:alpha="0.8"/>
+
+    </LinearLayout>
+
+    <!-- Ambient light effects -->
+    <View
+        android:id="@+id/ambientLight1"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="-100dp"
+        android:layout_marginTop="-100dp"
+        android:background="@drawable/logo_glow_circle"
+        android:alpha="0.15"/>
+
+    <View
+        android:id="@+id/ambientLight2"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="-125dp"
+        android:layout_marginBottom="-125dp"
+        android:background="@drawable/logo_glow_circle"
+        android:alpha="0.2"/>
+
+</RelativeLayout>

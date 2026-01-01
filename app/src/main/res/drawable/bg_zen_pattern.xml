@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Simple wave pattern -->
+    <path
+        android:pathData="M0,100 Q50,80 100,100 T200,100"
+        android:strokeColor="#4DF5E710"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M0,150 Q50,130 100,150 T200,150"
+        android:strokeColor="#4DF5E710"
+        android:strokeWidth="1"/>
+
+</vector>
